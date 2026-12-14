@@ -1,0 +1,19 @@
+Loaded 52 PDFs and 52 text pages.
+Retrieved excerpts (offline search, not generated AI):
+
+[1] 01_annual_leave.pdf, p. 1
+Annual leave
+Employees receive 18 paid annual leave days per calendar year. Request
+planned leave at least 7 days in advance through the People Portal. A
+manager approves the request.
+
+[2] 02_sick_leave.pdf, p. 1
+Sick leave
+Employees receive 10 sick leave days annually. Notify the team lead before
+the workday begins. A medical certificate is requested for more than 3
+consecutive sick days.
+
+[3] 10_offboarding.pdf, p. 1
+Offboarding
+Managers submit the exit checklist 3 business days before departure. IT
+revokes access on the final working day. Return all company assets.
